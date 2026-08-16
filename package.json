@@ -4,7 +4,7 @@
   "private": true,
   "type": "module",
   "dependencies": {
-    "pg": "^8.13.1"
+    "pg": "^8.23.0"
   },
   "scripts": {
     "check:syntax": "node scripts/check-syntax.mjs",
